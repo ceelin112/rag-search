@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 项目自定义：运行时产物与编辑器
+.env
+.venv/
+data/index/
+data/uploads/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

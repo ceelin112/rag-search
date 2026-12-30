@@ -1,0 +1,20 @@
+{"question": "他们后台的工作人员有没有可能偷看我的东西?", "gold_source": "星尘笔记_产品使用手册.md", "type": "semantic", "note": "口语化,原文用词是端到端加密"}
+{"question": "如果服务崩了一阵子,这段时间的钱能要回来吗?", "gold_source": "星尘笔记_订阅与退款政策.md", "type": "semantic", "note": "原文用词是可用性与赔付"}
+{"question": "我想让同事只能在我文章底下说两句,但别动我的字,该给他什么身份?", "gold_source": "星尘笔记_产品使用手册.md", "type": "semantic", "note": "原文用词是评论者与权限"}
+{"question": "写完之后为什么不能立刻查到?", "gold_source": "星尘笔记_产品使用手册.md", "type": "semantic", "note": "原文讲索引异步更新"}
+{"question": "换笔记工具的时候,以前文章之间互相跳转的链接会断吗?", "gold_source": "星尘笔记_数据迁移与兼容性.md", "type": "semantic", "note": "原文讲双向链接转换"}
+{"question": "我要把整个仓库挪到另一台机器,怎么做才不会漏东西?", "gold_source": "星尘笔记_数据迁移与兼容性.md", "type": "semantic", "note": "原文讲复制数据目录即完整备份"}
+{"question": "传大文件为什么要先申请地址再上传,不能一步到位?", "gold_source": "星尘笔记_API接入指南.md", "type": "semantic", "note": "原文讲 presign 与 commit"}
+{"question": "调用接口返回 429 应该怎么处理?", "gold_source": "星尘笔记_API接入指南.md", "type": "keyword", "note": "精确错误码"}
+{"question": "X-XC-Signature 这个请求头怎么算出来的?", "gold_source": "星尘笔记_API接入指南.md", "type": "keyword", "note": "专有标识符"}
+{"question": "分页查询时 page_size 最大能设到多少?", "gold_source": "星尘笔记_API接入指南.md", "type": "keyword", "note": "参数名精确匹配"}
+{"question": "Ctrl+Shift+N 这个快捷键是干什么的?", "gold_source": "星尘笔记_产品使用手册.md", "type": "keyword", "note": "符号串,纯向量几乎必错"}
+{"question": "RRF 公式里的 k 一般取多少?", "gold_source": "RAG技术说明.md", "type": "keyword", "note": "缩写词"}
+{"question": "ULID 是什么,为什么要用它做主键?", "gold_source": "星尘笔记_数据迁移与兼容性.md", "type": "keyword", "note": "专有名词"}
+{"question": "HNSW 是什么结构,为什么向量库默认用它?", "gold_source": "RAG技术说明.md", "type": "keyword", "note": "缩写词"}
+{"question": "团队版一个工作区最多能买多少个席位?", "gold_source": "星尘笔记_订阅与退款政策.md", "type": "numeric", "note": "与协作人数是干扰项"}
+{"question": "一个共享工作区最多支持几个人一起协作?", "gold_source": "星尘笔记_产品使用手册.md", "type": "numeric", "note": "与席位数是干扰项"}
+{"question": "专业版按年付费的话,折合下来每个月多少钱?", "gold_source": "星尘笔记_订阅与退款政策.md", "type": "numeric", "note": "需要做除法"}
+{"question": "自动快照默认保留多少份,存在哪个目录?", "gold_source": "星尘笔记_产品使用手册.md", "type": "numeric", "note": "两个数值"}
+{"question": "云同步和协作服务的月度可用性承诺是多少?", "gold_source": "星尘笔记_订阅与退款政策.md", "type": "numeric", "note": "百分比"}
+{"question": "七天无理由退款能退多少,有什么限制?", "gold_source": "星尘笔记_订阅与退款政策.md", "type": "numeric", "note": "条款条件"}
